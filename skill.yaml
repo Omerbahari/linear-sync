@@ -1,0 +1,22 @@
+name: linear-sync
+version: 1.0.0
+description: >
+  Bidirectional sync between Linear and OpenClaw workspace files.
+  Changes in Linear (status, comments, labels, priorities) are detected and written to memory files.
+  Agent work pushes back to Linear automatically.
+  Use when setting up Linear as mission control for AI agents.
+author: Omerbahari
+license: MIT
+tags:
+  - linear
+  - sync
+  - bidirectional
+  - project-management
+  - mission-control
+  - agents
+  - task-tracking
+files:
+  - SKILL.md
+  - sync.js
+  - config.json
+  - README.md

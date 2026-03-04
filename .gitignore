@@ -1,0 +1,4 @@
+config.json
+state/
+output/
+node_modules/

@@ -1,0 +1,21 @@
+{
+  "token": "lin_api_YOUR_API_KEY_HERE",
+  "teamId": "your-team-uuid-here",
+  "teamKey": "KEY",
+  "syncFile": "./state/linear-sync-state.json",
+  "statusFile": "./output/linear-board.md",
+  "states": {
+    "backlog": "state-uuid",
+    "todo": "state-uuid",
+    "in_progress": "state-uuid",
+    "in_review": "state-uuid",
+    "done": "state-uuid",
+    "canceled": "state-uuid"
+  },
+  "labels": {
+    "agent1": "label-uuid",
+    "agent2": "label-uuid",
+    "blocked": "label-uuid",
+    "urgent": "label-uuid"
+  }
+}
